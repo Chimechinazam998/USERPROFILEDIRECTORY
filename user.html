@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <!-- Viewport tag copied from class notes -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Profiles Directory - Project Submission</title>
+    <link rel="stylesheet" href="./CSS/user.css">
+</head>
+<body>
+    <div class="wrapper">
+        <header>
+            <h1>User Profiles Directory</h1>
+            <!-- Dark mode added last minute -->
+            <button id="darkToggle" class="btn-dark">Toggle Dark</button>
+        </header>
+
+        <main>
+            <!-- Search box from W3Schools example -->
+            <div id="searchContainer" style="margin-bottom: 20px;">
+                <input type="text" id="userSearch" placeholder="Search names...">
+            </div>
+
+            <div id="userGrid" class="grid-container">
+                <!-- JS will add cards here -->
+                <p class="loading-text">Loading users, please wait...</p>
+            </div>
+        </main>
+    </div>
+
+    <footer>
+        <p>Created by CHIME CHINAZAMEKPERE JULIET • Project Submission • <span id="currentYear"></span></p>
+    </footer>
+
+
+
+    <!-- Script at bottom like teacher showed us -->
+    <script src="./user.js"></script>
+
+    <script>
+        // Auto-update year in footer
+        document.getElementById('currentYear').textContent = new Date().getFullYear();
+    </script>
+</body>
+</html>

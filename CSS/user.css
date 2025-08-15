@@ -1,0 +1,174 @@
+/* Reset based on my frontend video tutorial */ 
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/*  MAIN TITLE STYLING  */
+header h1 {
+    font-family: 'Impact', 'Arial Black', sans-serif; 
+    font-size: 2.5rem;            
+    color: royalblue;             
+    text-shadow: 
+        2px 2px 0px white,      
+        4px 4px 0px darkblue;   
+    letter-spacing: 1.5px;       
+    margin: 20px 0;
+    text-align: center;
+    text-transform: uppercase;  
+    padding: 10px;
+    background: linear-gradient(to right, lightgray, white, lightgray);
+    border-radius: 10px;
+    border: 3px solid navy;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+/* Dark mode adjustment */
+body.dark-theme header h1 {
+    color: gold;
+    text-shadow: 
+        2px 2px 0px black,
+        4px 4px 0px darkgoldenrod;
+    background: linear-gradient(to right, #333, #555, #333);
+    border-color: goldenrod;
+}
+
+/* Body styles - */
+body {
+    font-family: Arial, sans-serif;
+    background: white;
+    color: black;
+    line-height: 1.5;
+    padding: 20px;
+}
+
+/* Dark mode - added after feedback */
+body.dark-theme {
+    background-color: #000;
+    color: #fff;
+}
+
+/* Header  styles*/
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1.5rem;
+}
+
+/* Card grid - copied from MDN docs */
+.grid-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 18px;
+}
+
+
+/* BOLDER CARD STYLES */
+.user-card {
+    /* Structure */
+    padding: 20px;
+    
+    /* Bold Visuals */
+    background: skyblue;
+    border: 3px solid black;        
+    border-radius: 12px;             
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2); 
+    
+    /* Bold Text */
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+
+/* Dark Mode Adjustments */
+body.dark-theme .user-card {
+    background: lightseagreen;
+    border-color: green;
+    color: yellow;
+}
+
+/* Hover Effect */
+.user-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+}
+
+/* Bold Title */
+.user-card h3 {
+    color: navy;
+    font-size: 1.3rem;
+    margin-bottom: 15px;
+    text-decoration: underline;
+}
+
+body.dark-theme .user-card h3 {
+    color: lightblue;
+}
+
+/* Toggle  */
+.btn-dark {
+    padding: 9px 18px;
+    background: #333;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+/* Loading text color */
+.loading-text {
+    color: pink;
+    text-align: center;
+}
+
+/* Search container styles */
+#searchContainer {
+    margin: 0 auto 20px; 
+    width: 80%;         
+    max-width: 500px;   
+}
+
+#userSearch {
+    width: 100%;
+    padding: 8px 12px;
+    border: 1px solid gray;   
+    border-radius: 4px;       
+    font-size: 1rem;           
+    background-color: yellow;    
+    color: black;              
+}
+
+/* Dark mode styles */
+body.dark-theme #userSearch {
+    background-color: dimgray;
+    color: white;
+    border-color: silver;
+}
+
+/* ===== FOOTER STYLES ===== */
+footer {
+  text-align: center;
+  margin-top: 3rem;
+  padding: 1.5rem 0;
+  border-top: 2px solid navy;  /* Thick border */
+  background: whitesmoke;
+  font-family: 'Courier New', monospace; /* Distinct from body text */
+}
+
+footer p {
+  color: black;
+  font-size: 0.9rem;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+/* Dark mode adjustment */
+body.dark-theme footer {
+  background: #222;
+  border-color: gold;
+}
+
+body.dark-theme footer p {
+  color: white;
+}
